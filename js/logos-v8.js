@@ -1,0 +1,1 @@
+window.R1Logos={"everyday":["toyota","nissan","hyundai","kia","ford","gmc","chevrolet","honda","mazda","jeep","volkswagen","volvo","byd","tesla"],"luxury":["rolls-royce","bentley","ferrari","lamborghini","porsche","aston-martin","mclaren","maserati","mercedes-benz","bmw","land-rover","lexus","audi","genesis","cadillac","lucid","lotus","jaguar"]};
